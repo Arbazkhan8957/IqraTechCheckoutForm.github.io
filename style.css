@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: #f2f4f7;
+}
+/* HEADER */
+.header {
+  background: #1f3c4d;
+  color: white;
+  text-align: center;
+  padding: 35px;
+  font-size: 28px;
+  font-weight: bold;
+}
+/* CONTAINER */
+.container {
+  display: flex;
+  gap: 25px;
+  padding: 30px;
+}
+/* FORM */
+.checkout-form {
+  flex: 2;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+.checkout-form h2 {
+  border-bottom: 2px solid #ccc;
+  margin-bottom: 20px;
+  padding-bottom: 8px;
+}
+/* LABEL */
+.checkout-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 500;
+}
+/* INPUT */
+.checkout-form input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+.checkout-form input:focus {
+  border-color: #1f3c4d;
+  box-shadow: 0 0 5px rgba(31, 60, 77, 0.3);
+  outline: none;
+}
+/* ROW */
+.row {
+  display: flex;
+  gap: 15px;
+}
+.row div {
+  flex: 1;
+}
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+.cards img {
+  width: 45px;
+}
+/* CHECKBOX */
+.checkout-form label.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+.checkbox input {
+  width: 18px;
+  height: 18px;
+  accent-color: #1f3c4d;
+  margin: 0;
+}
+/* BUTTON */
+.btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  background: #1f3c4d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #16303f;
+}
+/* CART */
+.cart {
+  flex: 1;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+.cart h3 {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+}
+/* ITEM */
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+.item img {
+  width: 40px;
+}
+.item p {
+  flex: 1;
+  color: #007bff;
+}
+.item span {
+  font-weight: bold;
+}
+/* TOTAL */
+.total {
+  margin-top: 15px;
+}
+/* FOOTER */
+.footer {
+  background: #1f3c4d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
+}
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+  }
+}
+@media (max-width: 600px) {
+  .row {
+    flex-direction: column;
+  }
+  .container {
+    padding: 15px;
+  }
+  .header {
+    font-size: 22px;
+  }
+}
